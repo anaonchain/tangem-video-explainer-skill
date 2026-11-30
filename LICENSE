@@ -1,6 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Peter Yang
+Copyright (c) 2026 The tangem-video-explainer-skill contributors (Tangem edition)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,16 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Tangem team edition (Tangem preset, Tangem kit, components folder, example, docs, and the
-small script changes listed in CREDITS.md):
-
-Copyright (c) 2026 The tangem-video-explainer-skill contributors
-
-Released under the same MIT License terms as above.
-
-Bundled fonts are not covered by the MIT License. They keep their own licence,
-the SIL Open Font License 1.1, whose full text sits next to each font in
-skills/tangem-video-explainer/fonts/ (Inter-OFL.txt, Archivo-OFL.txt, GolosText-OFL.txt).

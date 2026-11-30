@@ -11,6 +11,9 @@ Rendering runs on [HyperFrames](https://github.com/heygen-com/hyperframes), down
 
 ## Fonts (bundled, SIL Open Font License 1.1)
 
+The fonts are not covered by the MIT License in `LICENSE`; each keeps its own OFL licence, whose text sits next to it in `skills/tangem-video-explainer/fonts/`.
+
+
 - Inter, by The Inter Project Authors (from the original skill). `fonts/Inter-OFL.txt`
 - Archivo, by The Archivo Project Authors (Omnibus-Type). `fonts/Archivo-OFL.txt`
 - Golos Text, by The Golos Text Project Authors (Paratype). `fonts/GolosText-OFL.txt`
