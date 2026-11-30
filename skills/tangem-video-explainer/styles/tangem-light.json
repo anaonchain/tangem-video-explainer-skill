@@ -1,0 +1,80 @@
+{
+  "_about": "Tangem preset, light: white ground, black type, black ALL CAPS headlines, black and white only, no accent colour, no glow or gradient. Bright, for social feeds. Same fonts as tangem.json. Rules: tangem/STYLE.md.",
+  "background": "#FFFFFF",
+  "caption_y": {
+    "16:9": 965,
+    "9:16": 1500,
+    "1:1": 960
+  },
+  "caption": {
+    "font": [
+      "~/Library/Fonts/Graphik*LC*Medium*",
+      "~/Library/Fonts/Graphik*Medium*",
+      "/Library/Fonts/Graphik*Medium*",
+      "~/.local/share/fonts/Graphik*Medium*",
+      "~/.fonts/Graphik*Medium*",
+      "../fonts/GolosText-Variable.ttf"
+    ],
+    "weight": 500,
+    "size": 44,
+    "color": "#000000",
+    "box": "#FFFFFF",
+    "border": "#000000",
+    "border_width": 3,
+    "radius": 999,
+    "pad": [
+      34,
+      16
+    ],
+    "max_width": 640,
+    "balance": true,
+    "uppercase": false,
+    "max_words": 12,
+    "max_chars": 60,
+    "split_on_punct": false,
+    "emphasis": ""
+  },
+  "theme": {
+    "background": "#FFFFFF",
+    "surface": "#F0F0F0",
+    "surface_2": "#E4E4E4",
+    "border": "#00000026",
+    "text": "#000000",
+    "muted": "#595959",
+    "accent": "#000000",
+    "accent_2": "#333333",
+    "good": "#000000",
+    "warn": "#333333",
+    "danger": "#000000",
+    "glow": false,
+    "title_font": [
+      "~/Library/Fonts/Graphik*LC*Super*",
+      "~/Library/Fonts/Graphik*Super*",
+      "/Library/Fonts/Graphik*Super*",
+      "~/.local/share/fonts/Graphik*Super*",
+      "~/.fonts/Graphik*Super*",
+      "../fonts/Archivo-Variable.ttf"
+    ],
+    "body_font": [
+      "~/Library/Fonts/Graphik*LC*Regular*",
+      "~/Library/Fonts/Graphik*Regular*",
+      "/Library/Fonts/Graphik*Regular*",
+      "~/.local/share/fonts/Graphik*Regular*",
+      "~/.fonts/Graphik*Regular*",
+      "../fonts/GolosText-Variable.ttf"
+    ],
+    "number_font": [
+      "~/Library/Fonts/Graphik*LC*Black*",
+      "~/Library/Fonts/Graphik*Black*",
+      "/Library/Fonts/Graphik*Black*",
+      "~/.local/share/fonts/Graphik*Black*",
+      "~/.fonts/Graphik*Black*",
+      "../fonts/Archivo-Variable.ttf"
+    ],
+    "title_weight": 900,
+    "body_weight": 400,
+    "number_weight": 900
+  },
+  "sound_effects": "on",
+  "sfx_only_lufs": -16
+}

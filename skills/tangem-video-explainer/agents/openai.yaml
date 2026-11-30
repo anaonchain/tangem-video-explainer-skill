@@ -1,0 +1,4 @@
+interface:
+  display_name: "/tangem-video-explainer"
+  short_description: "Turn a topic, doc, or URL into a short Tangem-style explainer draft: black and white, ALL CAPS headlines, captions, sound effects."
+  default_prompt: "Use $tangem-video-explainer to turn this topic into a 20 to 30 second vertical explainer draft in the Tangem style (captions on, no voice, no music). Use only public or approved facts, build the draft, and open the review page."

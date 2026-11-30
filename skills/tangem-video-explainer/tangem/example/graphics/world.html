@@ -1,0 +1,96 @@
+<template id="world-tpl">
+  <div data-composition-id="world-comp" data-width="1080" data-height="1920" data-duration="12.00">
+    <!-- Example for the Tangem preset (9:16, 12 s, captions on, no voice, no music).
+         Look: charcoal ground + drifting dot field, white ALL CAPS headlines, line-drawn signs, black / white / grey only.
+         Safe zone for Reels / TikTok / Shorts: content inside x 120-888, y 300-1230; captions sit at y ~1500. -->
+    <style>
+      #tg .hd-pos { top: 330px; left: 120px; right: 192px; }
+      #tg .fine-pos { left: 120px; right: 192px; }
+    </style>
+    <div id="tg" class="st-stage tg">
+      <canvas id="dots" class="tg-dots" width="1080" height="1920" data-layout-allow-overflow></canvas>
+
+      <!-- s01 · hook: who holds the key -->
+      <div id="L1" class="tg-scene">
+        <div id="h1" class="tg-hd hd-pos">Who holds<br>the key?</div>
+        <svg class="tg-gx" width="1080" height="1920" viewBox="0 0 1080 1920">
+          <circle id="k1bow" class="tg-ln" cx="370" cy="980" r="86"/>
+          <circle id="k1hole" class="tg-ln" cx="370" cy="980" r="26"/>
+          <path id="k1shaft" class="tg-ln" d="M456 980 L740 980"/>
+          <path id="k1t1" class="tg-ln" d="M670 980 L670 1046"/>
+          <path id="k1t2" class="tg-ln" d="M726 980 L726 1030"/>
+        </svg>
+      </div>
+
+      <!-- s02 · the key stays with you -->
+      <div id="L2" class="tg-scene">
+        <div id="h2" class="tg-hd hd-pos">It stays<br>with you.</div>
+        <svg class="tg-gx" width="1080" height="1920" viewBox="0 0 1080 1920">
+          <rect id="c2" class="tg-ln" x="264" y="800" width="480" height="300" rx="30"/>
+          <g id="k2">
+            <circle class="tg-ln" cx="400" cy="950" r="44"/>
+            <path class="tg-ln" d="M444 950 L600 950 M560 950 L560 986 M592 950 L592 976"/>
+          </g>
+        </svg>
+        <div id="p2" class="tg-pill solid" style="left:404px;top:1170px">your key</div>
+      </div>
+
+      <!-- s03 · you sign each transfer -->
+      <div id="L3" class="tg-scene">
+        <div id="h3" class="tg-hd hd-pos">You sign.</div>
+        <svg class="tg-gx" width="1080" height="1920" viewBox="0 0 1080 1920">
+          <rect class="tg-ln" x="264" y="760" width="480" height="300" rx="30"/>
+          <path id="sig" class="tg-ln" d="M320 1180 C360 1120 390 1240 430 1170 S500 1110 530 1180 S600 1230 640 1160 L700 1160"/>
+        </svg>
+        <!-- a shared element from components/ (see components/README.md) -->
+        <img id="chk" src="../assets/components/check-badge/check-badge.svg" alt="" style="position:absolute;left:448px;top:1264px;width:112px;height:112px">
+        <div id="rip3" class="tg-rip" style="left:504px;top:910px"></div>
+      </div>
+
+      <!-- s04 · no key, no move -->
+      <div id="L4" class="tg-scene">
+        <div id="h4" class="tg-hd hd-pos">No key,<br>no move.</div>
+        <svg class="tg-gx" width="1080" height="1920" viewBox="0 0 1080 1920">
+          <path id="shackle" class="tg-ln" d="M424 900 L424 820 A80 80 0 0 1 584 820 L584 900" style="stroke-width:12"/>
+          <rect class="tg-solid" x="364" y="900" width="280" height="230" rx="34" style="stroke-width:8"/>
+          <g id="coin4"><circle class="tg-wf" cx="504" cy="1015" r="54"/><circle cx="504" cy="1015" r="32" fill="none" stroke="#141414" stroke-width="6"/></g>
+        </svg>
+        <div id="l4" class="tg-pill" style="left:384px;top:1162px">self-custody</div>
+      </div>
+    </div>
+    <script>
+      const stage = ExplainerStage.create("world-comp", { drift: false });
+      const k = TangemKit.create(stage, { light: false });
+      const tl = stage.tl;
+
+      k.halftone("#dots");
+      k.scenes(["#L1", "#L2", "#L3", "#L4"], ["s01", "s02", "s03", "s04"]);
+
+      // s01 · the key draws itself under the question
+      k.ghost("#h1", 0.0);
+      k.draw("#k1bow", 0.25, 0.6).draw("#k1hole", 0.45, 0.4).draw("#k1shaft", 0.6, 0.5).draw("#k1t1, #k1t2", 0.95, 0.3);
+      tl.fromTo("#L1 svg", { rotation: -4, transformOrigin: "50% 52%" }, { rotation: 4, duration: 2.9, ease: "sine.inOut" }, 0.1);
+
+      // s02 · the key slides into the card, pill pops
+      k.ghost("#h2", k.at("s02", 0.05));
+      k.draw("#c2", k.at("s02", 0.15), 0.6);
+      tl.fromTo("#k2", { x: -520 }, { x: 0, duration: 0.7, ease: "expo.out" }, k.at("s02", 0.5));
+      k.pop("#p2", k.at("s02", 1.4));
+      k.push("#L2 svg", k.at("s02"), k.before("s02"), 1.06);
+
+      // s03 · tap, signature draws, check pops
+      k.ghost("#h3", k.at("s03", 0.05));
+      k.ripple("#rip3", k.at("s03", 0.5));
+      k.draw("#sig", k.at("s03", 0.7), 0.7);
+      k.pop("#chk", k.at("s03", 1.4));
+
+      // s04 · the padlock closes on the coin
+      k.ghost("#h4", k.at("s04", 0.05));
+      k.pop("#coin4", k.at("s04", 0.3));
+      tl.fromTo("#shackle", { y: -90 }, { y: 0, duration: 0.35, ease: "power3.in" }, k.at("s04", 0.6));
+      k.pop("#l4", k.at("s04", 1.5));
+
+      stage.finalize();
+    </script>
+  </div>
+</template>

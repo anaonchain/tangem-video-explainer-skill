@@ -1,0 +1,51 @@
+/* Tangem kit: the Tangem preset's building blocks for graphics/*.html.
+ * Injected automatically when a graphic mentions TangemKit (build.py).
+ * Fonts come from the active style (Ftitle, Fbody, Fnum, Fcap): Graphik LC when installed, else Archivo + Golos Text.
+ * Rules behind every value: tangem/STYLE.md. Black, white and grey only; no accent colour, no gradient, no glow, no grain.
+ */
+.tg { position: absolute; inset: 0; overflow: hidden; background: #141414; color: #ffffff;
+      font-family: Fbody, "Graphik LC", Graphik, sans-serif; font-weight: 400; -webkit-font-smoothing: antialiased;
+      --tg-ground: #141414; --tg-ink: #ffffff; --tg-soft: #cfcfcf; --tg-line: #ffffff; --tg-faint: #6a6a6a; }
+.tg.light { background: #ffffff; color: #000000;
+      --tg-ground: #ffffff; --tg-ink: #000000; --tg-soft: #3a3a3a; --tg-line: #000000; --tg-faint: #9a9a9a; }
+
+/* one scene layer per beat; the camera wrapper is optional */
+.tg .tg-scene { position: absolute; inset: 0; overflow: hidden; }
+.tg .tg-cam { position: absolute; inset: 0; transform-origin: 50% 47%; }
+
+/* type: heavy ALL CAPS headline, second caps line, body line */
+.tg .tg-hd { position: absolute; left: 90px; right: 90px; text-align: center; color: var(--tg-ink);
+             font-family: Ftitle, "Graphik LC", Graphik, sans-serif; font-weight: 900; font-size: 92px; line-height: .95;
+             letter-spacing: -0.01em; word-spacing: 0.12em; text-transform: uppercase; }
+.tg .tg-lo { position: absolute; left: 150px; right: 150px; text-align: center; color: var(--tg-ink);
+             font-family: Ftitle, "Graphik LC", Graphik, sans-serif; font-weight: 800; font-size: 64px; line-height: 1;
+             word-spacing: 0.1em; text-transform: uppercase; }
+.tg .tg-fine { position: absolute; left: 120px; right: 120px; text-align: center; color: var(--tg-soft);
+               font-family: Fbody, "Graphik LC", Graphik, sans-serif; font-weight: 400; font-size: 34px; line-height: 1.3; }
+.tg .tg-num { font-family: Fnum, "Graphik LC", Graphik, sans-serif; font-weight: 900; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+
+/* shapes: outline pill, rounded mockup tile, black/white card */
+.tg .tg-pill { position: absolute; display: inline-block; padding: 14px 34px; border-radius: 999px;
+               border: 3px solid var(--tg-line); color: var(--tg-ink); font-family: Fbody, sans-serif; font-weight: 500;
+               font-size: 34px; line-height: 1.1; white-space: nowrap; }
+.tg .tg-pill.solid { background: var(--tg-ink); color: var(--tg-ground); }
+.tg .tg-tile { position: absolute; border-radius: 40px; overflow: hidden; background: #ffffff; }
+.tg .tg-tile img { display: block; width: 100%; height: auto; }
+.tg.light .tg-tile { box-shadow: 0 0 0 5px #000000; }
+.tg .tg-card { position: absolute; border-radius: 30px; background: #0b0b0b; box-shadow: inset 0 0 0 3px #d9d9d9; }
+.tg .tg-gray { filter: grayscale(1); }
+
+/* line-drawn signs (inline SVG): stroke, filled white, ground-coloured fill */
+.tg svg.tg-gx { position: absolute; left: 0; top: 0; overflow: visible; }
+.tg .tg-ln { fill: none; stroke: var(--tg-line); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.tg .tg-dash { fill: none; stroke: var(--tg-faint); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 14; }
+.tg .tg-wf { fill: var(--tg-ink); }
+.tg .tg-solid { fill: var(--tg-ground); stroke: var(--tg-line); stroke-width: 6; stroke-linejoin: round; }
+.tg .tg-svt { fill: var(--tg-ink); font-family: Ftitle, sans-serif; font-weight: 800; font-size: 40px; text-anchor: middle; }
+
+/* tap ripple (white on dark, black on light) */
+.tg .tg-rip { position: absolute; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%;
+              border: 7px solid var(--tg-ink); opacity: 0; }
+
+/* halftone dot field canvas */
+.tg canvas.tg-dots { position: absolute; inset: 0; width: 100%; height: 100%; }

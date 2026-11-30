@@ -1,0 +1,10 @@
+{
+  "name": "check-badge",
+  "kind": "svg",
+  "file": "check-badge.svg",
+  "size": [112, 112],
+  "grounds": ["dark"],
+  "use": "A confirmation: approved, signed, done. Pop it in with k.pop on the word it confirms, with a chime.",
+  "example": "<img id=\"ok\" src=\"../assets/components/check-badge/check-badge.svg\" style=\"position:absolute;left:448px;top:1260px;width:112px\">  then  k.pop(\"#ok\", k.at(\"s03\", 1.4));",
+  "source": "Drawn for this package. Public domain (CC0)."
+}
