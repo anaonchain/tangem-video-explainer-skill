@@ -2,9 +2,9 @@
 
 A Claude Code skill that turns a topic, a doc, or a link into a short animated explainer video in the Tangem look: black and white, heavy ALL CAPS headlines, captions, and sound effects. Vertical 9:16 for social by default.
 
-![Twelve frames from the example video: a key draws itself, slides into a card, a signature and a check appear, a padlock closes](docs/assets/example-contact.jpg)
+![Frames from the example video: a key draws itself, slides into a card, a signature and a check appear, a padlock closes](docs/assets/example-contact.jpg)
 
-*The bundled example: "self-custody in 12 seconds", rendered with `Style: tangem`.*
+*The bundled example: "self-custody in 12 seconds", rendered with `Style: tangem` (shown with Graphik LC; without it the bundled Archivo and Golos Text are used).*
 
 **Good for:** storyboards, animatics, and first drafts that show how an idea moves.
 

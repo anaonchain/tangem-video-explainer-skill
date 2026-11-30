@@ -2,7 +2,7 @@
 
 A Claude Code skill that turns a topic, a doc, or a link into a short animated explainer video in the Tangem look.
 
-![Twelve frames from the example video](assets/example-contact.jpg)
+![Frames from the example video](assets/example-contact.jpg)
 
 ## What you get
 

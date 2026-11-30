@@ -32,7 +32,7 @@ On the review page, play the draft, pause where something is wrong, and write a 
   renders/<name>-vN.mp4 the drafts (the newest two are kept)
 ```
 
-The MP4 in `renders/` is the file you share.
+The MP4 in `renders/` is the file you share. Share only the MP4, never the project folder: its `hf/` folder holds copies of the fonts it used, and Graphik LC is licensed to Tangem only.
 
 ## Ask for changes in plain words
 

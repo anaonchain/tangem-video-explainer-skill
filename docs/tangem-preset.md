@@ -20,7 +20,7 @@
 - **Numbers:** Graphik LC Black (fallback Archivo Black), tabular figures.
 - No serif and no script faces anywhere.
 
-Graphik LC is Tangem's licensed brand face and is not shipped here. If it is installed (macOS: `~/Library/Fonts` or `/Library/Fonts`; Linux: `~/.local/share/fonts`), the presets find it by name. Otherwise they use the bundled Archivo and Golos Text (both SIL Open Font License 1.1, licences in `fonts/`). Ask the brand or design team for the Graphik LC files and install them like any font.
+Graphik LC is Tangem's licensed brand face and is not shipped here. If it is installed (macOS: `~/Library/Fonts` or `/Library/Fonts`; Linux: `~/.local/share/fonts`), the presets find it by name. Otherwise they use the bundled Archivo and Golos Text (both SIL Open Font License 1.1, licences in `fonts/`). Tangem staff: install Graphik LC (the Latin + Cyrillic cut) from the company's licensed font library. It is licensed to Tangem only; do not share the files.
 
 ## 3. Captions
 

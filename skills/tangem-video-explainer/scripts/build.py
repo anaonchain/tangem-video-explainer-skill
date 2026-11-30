@@ -377,6 +377,7 @@ def render_primitive(sc, i, t0, d, W, H, safe_w, safe_h, A, hf, final_rows, prev
         if "TangemKit" in text and "tangem-kit.js" not in text:
             if not uses_stage:
                 inject_parts.extend([
+                    '<link rel="stylesheet" href="../assets/stage.css">',
                     '<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>',
                     '<script src="../assets/explainer-data.js"></script>',
                     '<script src="../assets/stage.js"></script>',

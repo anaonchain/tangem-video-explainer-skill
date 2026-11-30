@@ -23,5 +23,7 @@ Read this before you promise a video to anyone.
 
 ## Before anything goes public
 
+- Share the MP4 from `renders/` only, never the project folder (its `hf/` folder holds copies of licensed fonts).
+
 - Brand and legal review as for any other Tangem content.
 - Check the facts against the public source, and the dates against the launch plan.

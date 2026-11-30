@@ -32,12 +32,13 @@
 
 ## Optional
 
-- **Graphik LC.** The Tangem presets use it when it is installed on your machine and fall back to the bundled Archivo and Golos Text otherwise. Ask the brand or design team for the files and install them like any font (double-click on macOS).
+- **Graphik LC.** The Tangem presets use it when it is installed on your machine and fall back to the bundled Archivo and Golos Text otherwise. Tangem staff: install Graphik LC (the Latin + Cyrillic cut) from the company's licensed font library. It is licensed to Tangem only; do not share the files.
 - **Voiceover.** Run `~/.claude/skills/tangem-video-explainer/scripts/setup.sh --voice` once (about 1 GB more) for a free local voice. The Tangem default is captions only.
 
 ## Update
 
 ```sh
 cd tangem-video-explainer-skill && git pull
+rm -rf ~/.claude/skills/tangem-video-explainer
 cp -R skills/tangem-video-explainer ~/.claude/skills/
 ```

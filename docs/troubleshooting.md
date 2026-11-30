@@ -6,7 +6,7 @@
 
 **"style font not found".** A font path in a custom `style.json` points at a file that is not there. Fix the path, or delete the line to use the preset's fonts.
 
-**The headlines don't look like Graphik.** Graphik LC is not installed, so the bundled Archivo is used. Install the Graphik LC files from the brand team and render again.
+**The headlines don't look like Graphik.** Graphik LC is not installed, so the bundled Archivo is used. Tangem staff: install Graphik LC from the company's licensed font library and render again.
 
 **QA shows "outside the safe area (bottom edge)" for captions.** Expected: Tangem captions sit low, clear of the Reels and TikTok buttons. The check still passes (10/10). Any other element with that warning should move up.
 

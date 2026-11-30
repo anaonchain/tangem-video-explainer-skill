@@ -3,7 +3,7 @@
 Set `S` to this skill's `scripts` folder and `P` to the project folder. Run Python scripts through `$S/py`, which manages an isolated venv at `~/.cache/video-explainer/venv`. HyperFrames runs via `npx`, pinned to `0.9.79`.
 
 ```bash
-S=~/.claude/skills/tangem-video-explainer/scripts
+S=<this skill's folder>/scripts   # usually ~/.claude/skills/tangem-video-explainer/scripts
 P=~/Videos/explainers/how-https-works
 mkdir -p "$P/graphics" "$P/media" "$P/captures"
 ```
